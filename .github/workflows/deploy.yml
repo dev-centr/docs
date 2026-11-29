@@ -147,14 +147,14 @@ jobs:
             build/site/link-validator/report.json
             build/contrast-check.json
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 3
 
       - name: Upload successful contrast baseline
         uses: actions/upload-artifact@v7
         with:
           name: contrast-baseline
           path: build/contrast-check-baseline.json
-          retention-days: 30
+          retention-days: 3
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
