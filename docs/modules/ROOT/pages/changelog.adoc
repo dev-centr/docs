@@ -5,7 +5,7 @@
 :page-audience: Maintainers and readers tracking functional history of this hub
 :page-usage-context: Timeline index on the Dev-Centr docs hub
 :page-last-author: name=Ryan Johnson; harness=grok-bot; model=unknown
-:page-last-edited: 2026-11-25
+:page-last-edited: 2026-12-01
 
 ifndef::page-context-active[]
 [.page-context.page-context-lead]
@@ -18,6 +18,13 @@ Last updated:: {page-last-edited}
 endif::[]
 
 This page is the index of changelogs across the Dev-Centr documentation hub. Each component keeps its own changelog next to its own pages; this index is the one place to find them all.
+
+== 2026-12-01
+
+=== Nightly link validator artifact pin
+
+* `link-validator-nightly.yml` now uses `actions/upload-artifact@v7`, matching the deploy workflow upload steps.
+* Detail: xref:changelog-details/2026-12-01 - link-validator-upload-artifact-v7.adoc[Nightly link validator artifact pin].
 
 == 2026-11-25
 

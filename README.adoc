@@ -13,6 +13,9 @@ ifdef::env-github[]
 <a href="https://github.com/dev-centr/docs/stargazers"><img src="https://img.shields.io/github/stars/dev-centr/docs.svg?style=for-the-badge" alt="Stars"></a>
 <a href="https://github.com/dev-centr/docs/issues"><img src="https://img.shields.io/github/issues/dev-centr/docs.svg?style=for-the-badge" alt="Issues"></a>
 <br />
+<a href="https://docs.devcentr.org"><img src="https://img.shields.io/badge/Docs-Dev--Centr-127266?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Docs | Dev-Centr"></a>
+<a href="https://github.com/dev-centr/docs/actions/workflows/deploy.yml"><img src="https://github.com/dev-centr/docs/actions/workflows/deploy.yml/badge.svg" alt="Deploy to GitHub Pages"></a>
+<br />
 <h3 align="center">Dev-Centr Documentation</h3>
 <p align="center">
 Dev-Centr documentation hub. Antora site aggregating dev-centr projects.<br />
@@ -30,6 +33,12 @@ image:https://img.shields.io/github/contributors/dev-centr/docs.svg?style=for-th
 image:https://img.shields.io/github/forks/dev-centr/docs.svg?style=for-the-badge[Forks,link=https://github.com/dev-centr/docs/network/members]
 image:https://img.shields.io/github/stars/dev-centr/docs.svg?style=for-the-badge[Stars,link=https://github.com/dev-centr/docs/stargazers]
 image:https://img.shields.io/github/issues/dev-centr/docs.svg?style=for-the-badge[Issues,link=https://github.com/dev-centr/docs/issues]
+
+[.text-center]
+--
+image:https://img.shields.io/badge/Docs-Dev--Centr-127266?style=for-the-badge&logo=readthedocs&logoColor=white[Docs | Dev-Centr,link=https://docs.devcentr.org]
+image:https://github.com/dev-centr/docs/actions/workflows/deploy.yml/badge.svg[Deploy to GitHub Pages,link=https://github.com/dev-centr/docs/actions/workflows/deploy.yml]
+--
 
 = Dev-Centr Documentation
 

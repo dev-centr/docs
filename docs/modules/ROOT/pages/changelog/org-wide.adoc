@@ -6,6 +6,12 @@
 
 This page is the org-wide changelog: significant documentation and project activity across Dev-Centr. New entries are added at the top. For per-component shipping notes, see the xref:../changelog.adoc[Changelog Index]; for release tags, see repository tags and release notes.
 
+== 2026-12-01
+
+=== Hub CI artifact pins
+
+* **Nightly link validator.** `link-validator-nightly.yml` uploads reports with `actions/upload-artifact@v7` (was v4), consistent with `deploy.yml` check-report artifacts. No input or retention changes.
+
 == 2026-11-25
 
 === Architecture and Git AI pages rehomed

@@ -1,0 +1,21 @@
+= 2026-12-01
+:hide-page:
+:navtree-parent: changelog.adoc
+:page-orig-author: Composer on behalf of Ryan Johnson
+:page-last-author: Composer on behalf of Ryan Johnson
+:page-last-edited: 2026-12-01
+
+== Link validator nightly: `upload-artifact` v7
+
+Dependabot aligned `link-validator-nightly.yml` with the deploy workflow.
+
+=== What changed
+
+* `.github/workflows/link-validator-nightly.yml` — `actions/upload-artifact@v4` → `@v7` on the *Upload link validator report* step.
+* `.github/workflows/deploy.yml` already pinned `actions/upload-artifact@v7` for contrast and link-validator report artifacts; only the nightly workflow lagged behind.
+
+=== Maintainer notes
+
+* Step inputs are unchanged: `name`, multi-line `path` to `build/site/link-validator/report.{json,md}`, `if-no-files-found: warn`, `retention-days: 3`.
+* The nightly job still sets `LINK_VALIDATOR_CACHE_BYPASS=true` and uploads reports for triage when the scheduled or manual workflow runs.
+* Further GitHub Actions bumps for this repo are grouped in `.github/dependabot.yml` under the `github-actions` ecosystem.
