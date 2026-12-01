@@ -13,6 +13,14 @@ This page is the **central** Todo & Roadmap for the Dev-Centr org. It summarizes
 * **code-lens (IDE)** — Pedagogical lens switching in editors via link:https://github.com/AMDphreak/code-lens[code-lens]: VS Code webview + AI-generated variants; Zed via LSP/inlays. Feasibility: link:https://github.com/AMDphreak/code-lens/blob/main/docs/editor-integrations.md[editor integrations doc].
 * **AI studio tooling** — Prefer marketplace/MCP install ladders when shipping connectors into Cursor-like studios; see xref:general-knowledge::explanation/infrastructure/studio-mcp-install-strategies.adoc[Studio MCP install strategies] and the xref:general-knowledge::reference/ai-studio-tooling-catalog.adoc[AI studio tooling catalog].
 * **Fonts / Appearance** — DevCentr can pick and install five OS coding fonts for *this app*. Project Fontsource lock and a Suitcase-style manager are later / separate products -- recorded, not forgotten. Public spec: xref:platforms:specifications:components/appearance.adoc[Appearance (code font)]. Member orientation: team-docs *Font lock*.
+* **Mandatory WebMCP baseline (all web surfaces)** — WebMCP (`document.modelContext`) is now a Web Band A baseline across marketing, landing, docs, and interactive web designs (`general-knowledge::reference/agent-operable-web-ui.adoc`, skill `agent-operable-web-ui`). Rollout to existing owned sites is scheduled for **week of 2026-12-08**.
+* **Docs hub Policy Overlay & topic-first navigation** — v1 right-side hovering `<devcentr-policy-overlay>` web component ships now; v2 modular multi-article companion panes, topic-scoped Diátaxis tabs with multi-topic indexes, and surgical lazy nav DOM are scheduled for **week of 2026-12-08+** — see xref:docs-site/policy-overlay-and-topic-nav.adoc[Policy overlay & topic nav].
+
+== Scheduled agent queue (week of 2026-12-08)
+
+* [ ] **WebMCP rollout to existing web designs** — audit and wire feature-detected `document.modelContext` entry-point/navigation tools, declarative `<form toolname>`, and interactive action bridges across existing owned sites (`devcentr.org`, `docs.devcentr.org`, `stack-advisor`, and sibling org sites).
+* [ ] **Publish `site-nav-tree` v0.6.15 → `facto-stack` → `dev-centr/docs`** — ship the unindexed/cross-ref owner-root fix, post-SoftNav `hashchange` forest-recovery fix, and `76dbfe7` into the hub build.
+* [ ] **Antora v2 multi-article companion panes & topic-first surgical nav DOM** — execute Phase 2 of xref:docs-site/policy-overlay-and-topic-nav.adoc[Policy overlay & topic nav] (`valentus-theme` v5 / `antora-solidstart`, cross-topic How-to/Tutorial indexes, JSON-backed surgical nav mount/unmount).
 
 == Current priorities (summary)
 

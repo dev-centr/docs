@@ -1,0 +1,107 @@
+{
+  "schema": "devcentr/policy-overlay/1",
+  "generatedAt": "2026-12-01",
+  "excludePaths": [
+    "/",
+    "/home/",
+    "/home/changelog/",
+    "/home/where-docs-live/",
+    "/home/todo-roadmap/"
+  ],
+  "about": {
+    "title": "About Policy Overlay",
+    "summary": "This companion overlay compares a technical documentation page against how Dev-Centr actually adopts, mandates, or scopes that topic by default.",
+    "why": "Reference and explanation pages stay focused on durable technical facts rather than bloating with house status, Band assignments, and internal rule pointers. Policy lives here as a structured, precompiled layer.",
+    "usage": [
+      "Click Policy in the page contents sidebar to compare the current page against Dev-Centr defaults.",
+      "On desktop, the panel floats along the right edge while clicks pass through the transparent boundary so you can keep scrolling and reading the main article.",
+      "On pages with a compiled policy entry, switch between the Policy and About tabs at the top of the panel.",
+      "On pages without a compiled entry yet, this panel opens directly to this explanation."
+    ],
+    "authoring": "Entries are precompiled in supplemental-ui/data/policy-overlay-manifest.json (and planned for build-time extraction from agent-rules metadata and :page-policy-id: page attributes)."
+  },
+  "policies": {
+    "/general-knowledge/reference/agent-operable-web-ui/": {
+      "topic": "Agent-operable web UI (WebMCP & Vercel UI SDK)",
+      "status": "mandatory",
+      "statusLabel": "Mandatory — Web Band A",
+      "summary": "WebMCP (document.modelContext) is mandatory across all new Dev-Centr web designs—including marketing, landing, and docs sites—because agents land on marketing pages to reach sign-in, launch apps, search docs, or submit forms.",
+      "defaults": [
+        "Marketing, landing, and docs sites: pair web-crawlability with feature-detected document.modelContext entry-point/navigation tools plus declarative <form toolname> attributes.",
+        "Existing SPAs: register typed domain tools via document.modelContext.registerTool() behind feature detection (never the deprecated early-2026 navigator.modelContext alias).",
+        "Vercel UI SDK (shadcn UI SDK, vercel-labs/ui): optional beta reference implementation for new or cross-framework UI primitives; WebMCP is mandatory, UI SDK is not a forced lock-in.",
+        "Always gate destructive mutations behind explicit human confirmation (allow hook) and keep server-side authn/authz authoritative."
+      ],
+      "exceptions": "Existing owned sites are queued for incremental WebMCP rollout starting week of 2026-12-08.",
+      "rules": [
+        { "label": "general/agent-operable-web-ui.md", "href": "https://github.com/dev-centr/agent-rules/blob/main/general/agent-operable-web-ui.md" },
+        { "label": "skill: agent-operable-web-ui", "href": "https://github.com/dev-centr/agent-rules/blob/main/skills/agent-operable-web-ui/SKILL.md" }
+      ],
+      "sections": [
+        { "heading": "Position in the essential web stack", "note": "Promoted from Web Band B to Web Band A on 2026-12-01; no N/A exemption for marketing pages." },
+        { "heading": "Vercel UI SDK (also known as shadcn UI SDK)", "note": "Evaluated as watch/beta reference (Apache-2.0, 0.1.0-beta.x). Pin versions deliberately if adopted." }
+      ],
+      "updated": "2026-12-01"
+    },
+    "/general-knowledge/how-to/add-agent-operable-web-ui/": {
+      "topic": "Wiring WebMCP onto web sites & apps",
+      "status": "mandatory",
+      "statusLabel": "Mandatory — Web Band A",
+      "summary": "Required onboarding procedure for every new Dev-Centr web surface. Choose Step 2A/2B on marketing & docs sites, Step 2C on existing SPAs, or Step 2D when evaluating Vercel UI SDK.",
+      "defaults": [
+        "Always feature-detect document.modelContext so unsupported browsers no-op with zero errors.",
+        "Verify tool payloads contain no secrets, tokens, or credentials.",
+        "Confirm destructive tools pause or block at the allow gate."
+      ],
+      "rules": [
+        { "label": "skill: agent-operable-web-ui", "href": "https://github.com/dev-centr/agent-rules/blob/main/skills/agent-operable-web-ui/SKILL.md" },
+        { "label": "skill: ship-app", "href": "https://github.com/dev-centr/agent-rules/blob/main/skills/ship-app/SKILL.md" }
+      ],
+      "updated": "2026-12-01"
+    },
+    "/general-knowledge/explanation/architecture/classes/web/": {
+      "topic": "Web delivery class (Band A–C matrix)",
+      "status": "mandatory",
+      "statusLabel": "Active shipping checklist",
+      "summary": "Every browser-delivered Dev-Centr product copies this matrix (or auxiliary-web.cmk) into its plan and clears Band A before 1.0.",
+      "defaults": [
+        "Band A includes build/version identity, Help entry, error boundary, auth expiry UX, connectivity honesty, deploy/rollback, CSP headers, and WebMCP agent-operable UI.",
+        "Mark any row N/A only with a written reason in the checklist sidecar (note: WebMCP has no blanket marketing-site exemption)."
+      ],
+      "rules": [
+        { "label": "skill: ship-app", "href": "https://github.com/dev-centr/agent-rules/blob/main/skills/ship-app/SKILL.md" }
+      ],
+      "updated": "2026-12-01"
+    },
+    "/general-knowledge/reference/web-design-tools/": {
+      "topic": "Web design canvases & site hosts",
+      "status": "default",
+      "statusLabel": "Recommended default",
+      "summary": "Use Penpot for open self-hosted/greenfield design, Lunacy for free local .fig editing, or Figma when partners require it. Do not build primary owned sites on Framer.",
+      "defaults": [
+        "Keep canonical public sites in git-backed code (Astro, SolidStart, Next.js, etc.), never inside a closed SaaS host.",
+        "Pair visual work with notable-web-ui-designs.adoc and ai-site-design-contract.adoc."
+      ],
+      "rules": [
+        { "label": "skill: web-ui-design-references", "href": "https://github.com/dev-centr/agent-rules/blob/main/skills/web-ui-design-references/SKILL.md" }
+      ],
+      "updated": "2026-12-01"
+    },
+    "/general-knowledge/reference/ai-site-design-contract/": {
+      "topic": "AI site design contract",
+      "status": "default",
+      "statusLabel": "Active visual guardrail",
+      "summary": "Required alongside notable-web-ui-designs.adoc whenever an AI agent designs, polishes, or redesigns a public web UI.",
+      "defaults": [
+        "Lock semantic CSS tokens before generating sections.",
+        "Include light and dark themes following prefers-color-scheme with a top-right iconified toggle.",
+        "Run dev-centr/view-check in light and dark until passing (record intentional waivers in exceptions)."
+      ],
+      "rules": [
+        { "label": "general/web-ui-design-references.md", "href": "https://github.com/dev-centr/agent-rules/blob/main/general/web-ui-design-references.md" },
+        { "label": "general/ux-defaults.md", "href": "https://github.com/dev-centr/agent-rules/blob/main/general/ux-defaults.md" }
+      ],
+      "updated": "2026-12-01"
+    }
+  }
+}

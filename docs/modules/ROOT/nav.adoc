@@ -5,6 +5,7 @@
 * xref:docs-site/index.adoc[Docs site]
 ** xref:docs-site/antora-ui-branding.adoc[Antora UI branding]
 ** xref:docs-site/nav-scroll-performance-ab.adoc[Nav scroll performance A/B]
+** xref:docs-site/policy-overlay-and-topic-nav.adoc[Policy overlay & topic nav]
 * xref:nomenclature.adoc[Nomenclature]
 ** xref:glossary.adoc[Glossary]
 *** xref:glossary/user.adoc[user]
