@@ -1,0 +1,19 @@
+= 2026-12-01
+
+:hide-page:
+:navtree-parent: changelog.adoc
+:page-audience: Maintainers of member-only static sites
+:page-usage-context: Changelog detail for the Dev-Centr docs hub
+:page-orig-author: name=Ryan Johnson; harness=Cursor; model=grok-4.7
+:page-last-author: name=Ryan Johnson; harness=Cursor; model=grok-4.7
+:page-last-edited: 2026-12-01
+
+== Cloudflare Access uses Private Docs Login
+
+The Tools stub for Cloudflare Access sends GitHub readers through Private Docs Login. A per-team GitHub OAuth app is not a documented path.
+
+== Summary of changes
+
+* xref:tools/cloudflare-access.adoc[Cloudflare Access] names Private Docs Login as the GitHub login: generic OpenID Connect, groups claim, GitHub App install.
+* The stub no longer describes registering a GitHub OAuth app, Finish setup, or the `enterprise-setup` URL.
+* The tools index uses the same wording.

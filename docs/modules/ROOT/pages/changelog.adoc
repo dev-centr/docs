@@ -21,6 +21,11 @@ This page is the index of changelogs across the Dev-Centr documentation hub. Eac
 
 == 2026-12-01
 
+=== Cloudflare Access uses Private Docs Login
+
+* The Tools stub for Cloudflare Access sends GitHub readers through Private Docs Login. It does not describe a per-team GitHub OAuth app.
+* Detail: xref:changelog-details/2026-12-01 - cloudflare-access-private-docs-login.adoc[Cloudflare Access uses Private Docs Login].
+
 === Vibrato checkout path
 
 * Local hub builds resolve DevCentr Vibrato from GitHub `dev-centr/vibrato` to the checkout folder `devcentr-vibrato`.
