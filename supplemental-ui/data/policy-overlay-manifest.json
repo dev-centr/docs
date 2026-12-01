@@ -30,6 +30,7 @@
         "Marketing, landing, and docs sites: pair web-crawlability with feature-detected document.modelContext entry-point/navigation tools plus declarative <form toolname> attributes.",
         "Existing SPAs: register typed domain tools via document.modelContext.registerTool() behind feature detection (never the deprecated early-2026 navigator.modelContext alias).",
         "Vercel UI SDK (shadcn UI SDK, vercel-labs/ui): optional beta reference implementation for new or cross-framework UI primitives; WebMCP is mandatory, UI SDK is not a forced lock-in.",
+        "SolidJS version floor (mandatory): all new SolidJS / SolidStart projects MUST target SolidJS v2.0+ (solid-js >=2.0.0 <3, @solidjs/web >=2.0.0 <3) for @ui-sdk/solid compatibility (Solid 1.x is unsupported).",
         "Always gate destructive mutations behind explicit human confirmation (allow hook) and keep server-side authn/authz authoritative."
       ],
       "exceptions": "Existing owned sites are queued for incremental WebMCP rollout starting week of 2026-12-08.",

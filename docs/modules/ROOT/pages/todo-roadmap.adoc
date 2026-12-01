@@ -18,7 +18,7 @@ This page is the **central** Todo & Roadmap for the Dev-Centr org. It summarizes
 
 == Scheduled agent queue (week of 2026-12-08)
 
-* [ ] **WebMCP rollout to existing web designs** — audit and wire feature-detected `document.modelContext` entry-point/navigation tools, declarative `<form toolname>`, and interactive action bridges across existing owned sites (`devcentr.org`, `docs.devcentr.org`, `stack-advisor`, and sibling org sites).
+* [ ] **WebMCP rollout to existing web designs (+ SolidJS v2.0+ check)** — audit and wire feature-detected `document.modelContext` entry-point/navigation tools, declarative `<form toolname>`, and interactive action bridges across existing owned sites (`devcentr.org`, `docs.devcentr.org`, `stack-advisor`, and sibling org sites), upgrading Solid 1.x sites to **SolidJS v2.0+** (`solid-js >=2.0.0 <3`, `@solidjs/web >=2.0.0 <3`) where `@ui-sdk/solid` is adopted.
 * [ ] **Publish `site-nav-tree` v0.6.15 → `facto-stack` → `dev-centr/docs`** — ship the unindexed/cross-ref owner-root fix, post-SoftNav `hashchange` forest-recovery fix, and `76dbfe7` into the hub build.
 * [ ] **Antora v2 multi-article companion panes & topic-first surgical nav DOM** — execute Phase 2 of xref:docs-site/policy-overlay-and-topic-nav.adoc[Policy overlay & topic nav] (`valentus-theme` v5 / `antora-solidstart`, cross-topic How-to/Tutorial indexes, JSON-backed surgical nav mount/unmount).
 
