@@ -86,7 +86,7 @@ content:
       branches: HEAD
       start_path: docs
 
-    - url: https://github.com/dev-centr/devcentr.git
+    - url: https://github.com/dev-centr/vibrato.git
       branches: HEAD
       start_path: docs
     - url: https://github.com/dev-centr/devcentr.org.git
