@@ -72,7 +72,7 @@ content:
       branches: HEAD
       start_path: docs
       worktrees: true
-    - url: ../devcentr
+    - url: ../devcentr-vibrato
       branches: HEAD
       start_path: docs
       worktrees: true
