@@ -160,6 +160,10 @@ content:
       branches: HEAD
       start_path: docs
       worktrees: true
+    - url: ../identity
+      branches: HEAD
+      start_path: docs
+      worktrees: true
     - url: .
       branches: HEAD
       start_path: tools-docs
