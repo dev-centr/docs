@@ -1,7 +1,7 @@
 import { copyFile, mkdir, readFile } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
 
-const source = resolve('node_modules/@dev-centr/themed-svg/browser/themed-svg-element.js')
+const source = resolve('node_modules/@devcentr/themed-svg/browser/themed-svg-element.js')
 const destination = resolve('supplemental-ui/js/vendor/themed-svg-element.js')
 const check = process.argv.includes('--check')
 

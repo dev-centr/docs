@@ -335,7 +335,7 @@ This page is the org-wide changelog: significant documentation and project activ
 
 === Dark-mode Mermaid diagram box fills
 
-* Bumped `@dev-centr/themed-svg` to **0.2.3** and regenerated themed diagrams / vendor runtime so node fills follow host dark mode (no light boxes under light text).
+* Bumped `@devcentr/themed-svg` to **0.2.3** and regenerated themed diagrams / vendor runtime so node fills follow host dark mode (no light boxes under light text).
 
 == 2026-09-10
 
