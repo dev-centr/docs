@@ -86,8 +86,8 @@ content:
       branches: HEAD
       start_path: docs
 
-    # GitHub repo is vibrato. The hive checkout folder is devcentr-vibrato
-    # (.antora-source-id in that checkout maps this URL for local builds).
+    # GitHub repository and hive checkout folder are both vibrato.
+    # .antora-source-id in that checkout maps this URL for local builds.
     - url: https://github.com/dev-centr/vibrato.git
       branches: HEAD
       start_path: docs

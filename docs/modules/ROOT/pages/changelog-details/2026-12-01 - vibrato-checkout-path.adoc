@@ -6,12 +6,13 @@
 :page-usage-context: Changelog detail for the Dev-Centr docs hub
 :page-orig-author: name=Ryan Johnson; harness=Cursor; model=grok-4.7
 :page-last-author: name=Ryan Johnson; harness=Cursor; model=grok-4.7
-:page-last-edited: 2026-12-01
+:page-last-edited: 2026-12-05
 
 == Vibrato checkout path
 
 Local hub builds follow the renamed Vibrato repository.
 
 * The production playbook source stays `https://github.com/dev-centr/vibrato.git`. That is the GitHub repository name.
-* The checkout on disk is `devcentr-vibrato`, next to this repo. `antora-playbook.testing.yml` now uses that sibling path. It had been `../devcentr`.
-* The Vibrato checkout carries `.antora-source-id` for `https://github.com/dev-centr/vibrato`, so a local run of `antora-playbook.yml` resolves that remote to the folder even though the folder name and the repository name differ.
+* On this date the checkout on disk was `devcentr-vibrato`, next to this repo. `antora-playbook.testing.yml` was pointed at that sibling path. It had been `../devcentr`.
+* The Vibrato checkout carries `.antora-source-id` for `https://github.com/dev-centr/vibrato`, so a local run of `antora-playbook.yml` resolves that remote to the folder. On this date the folder name and the repository name differed.
+* The checkout folder is now `vibrato`. See xref:changelog-details/2026-12-05 - vibrato-checkout-folder.adoc[Vibrato checkout folder].

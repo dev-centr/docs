@@ -26,6 +26,12 @@ This page is the index of changelogs across the Dev-Centr documentation hub. Eac
 * Moved the hub from Facto `v0.5.3` to `v0.5.6`. The theme switch no longer freezes the page and keeps a saved theme when the tab is hidden, search results and the favicon stay correct after a soft navigation, and the header logo and title behave like links.
 * Contrast Check 0.5.0 comes with the pack. Without the optional `ui-check` binary the built-in checks run as before.
 
+=== Vibrato checkout folder
+
+* The hive checkout next to this repo is `vibrato`, the same name as the GitHub repository `dev-centr/vibrato`.
+* Local testing builds use that folder: `../vibrato` in `antora-playbook.testing.yml`.
+* Detail: xref:changelog-details/2026-12-05 - vibrato-checkout-folder.adoc[Vibrato checkout folder].
+
 == 2026-12-01
 
 === Cloudflare Access uses Private Docs Login
@@ -35,7 +41,7 @@ This page is the index of changelogs across the Dev-Centr documentation hub. Eac
 
 === Vibrato checkout path
 
-* Local hub builds resolve DevCentr Vibrato from GitHub `dev-centr/vibrato` to the checkout folder `devcentr-vibrato`.
+* Local hub builds resolved DevCentr Vibrato from GitHub `dev-centr/vibrato` to the checkout folder `devcentr-vibrato`.
 * Detail: xref:changelog-details/2026-12-01 - vibrato-checkout-path.adoc[Vibrato checkout path].
 
 == 2026-11-25

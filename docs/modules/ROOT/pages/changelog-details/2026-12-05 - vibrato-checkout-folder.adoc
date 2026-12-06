@@ -1,0 +1,17 @@
+= 2026-12-05
+
+:hide-page:
+:navtree-parent: changelog.adoc
+:page-audience: Maintainers building the docs hub locally
+:page-usage-context: Changelog detail for the Dev-Centr docs hub
+:page-orig-author: name=Ryan Johnson; harness=Cursor; model=grok-4.7
+:page-last-author: name=Ryan Johnson; harness=Cursor; model=grok-4.7
+:page-last-edited: 2026-12-05
+
+== Vibrato checkout folder
+
+The Vibrato docs checkout uses the same name as the GitHub repository.
+
+* The folder next to this repo is `vibrato`.
+* `antora-playbook.testing.yml` points at `../vibrato`.
+* The production playbook source stays `https://github.com/dev-centr/vibrato.git`. `.antora-source-id` in that checkout maps the GitHub URL to the local folder.
