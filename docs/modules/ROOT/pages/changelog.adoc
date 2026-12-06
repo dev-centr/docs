@@ -21,6 +21,10 @@ This page is the index of changelogs across the Dev-Centr documentation hub. Eac
 
 == 2026-12-06
 
+=== Facto 0.5.8 and Valentus 4.3.6 heading jumps
+
+* Moved the hub from Facto `v0.5.7` and Valentus `v4.3.5` to Facto `v0.5.8` and Valentus `v4.3.6`. A same-page heading or TOC hash no longer reloads the article or hides the target under the sticky header.
+
 === Valentus 4.3.5 fragment jumps
 
 * Moved the UI bundle from Valentus `v4.3.3` to `v4.3.5`. Hash URLs and in-article heading links no longer throw when the page has no Default UI toolbar. Keyword pill links were already correct at `/home/keywords`.
