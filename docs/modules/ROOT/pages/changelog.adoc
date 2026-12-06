@@ -5,7 +5,7 @@
 :page-audience: Maintainers and readers tracking functional history of this hub
 :page-usage-context: Timeline index on the Dev-Centr docs hub
 :page-last-author: name=Ryan Johnson; harness=Cursor; model=grok-4.7
-:page-last-edited: 2026-12-05
+:page-last-edited: 2026-12-06
 
 ifndef::page-context-active[]
 [.page-context.page-context-lead]
@@ -19,7 +19,11 @@ endif::[]
 
 This page is the index of changelogs across the Dev-Centr documentation hub. Each component keeps its own changelog next to its own pages; this index is the one place to find them all.
 
-== 2026-12-05
+== 2026-12-06
+
+=== Valentus 4.3.5 fragment jumps
+
+* Moved the UI bundle from Valentus `v4.3.3` to `v4.3.5`. Hash URLs and in-article heading links no longer throw when the page has no Default UI toolbar. Keyword pill links were already correct at `/home/keywords`.
 
 === Facto 0.5.7
 
