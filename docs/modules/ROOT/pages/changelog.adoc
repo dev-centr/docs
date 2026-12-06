@@ -21,6 +21,10 @@ This page is the index of changelogs across the Dev-Centr documentation hub. Eac
 
 == 2026-12-05
 
+=== Facto 0.5.7
+
+* Moved the hub from Facto `v0.5.6` to `v0.5.7`. A page restored with Back or Forward shows the saved light or dark choice, and a soft navigation to a page missing from the sidebar no longer leaves the previous page marked as current.
+
 === Facto 0.5.6
 
 * Moved the hub from Facto `v0.5.3` to `v0.5.6`. The theme switch no longer freezes the page and keeps a saved theme when the tab is hidden, search results and the favicon stay correct after a soft navigation, and the header logo and title behave like links.
