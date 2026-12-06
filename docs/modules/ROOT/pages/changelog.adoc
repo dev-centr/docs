@@ -5,7 +5,7 @@
 :page-audience: Maintainers and readers tracking functional history of this hub
 :page-usage-context: Timeline index on the Dev-Centr docs hub
 :page-last-author: name=Ryan Johnson; harness=Cursor; model=grok-4.7
-:page-last-edited: 2026-12-01
+:page-last-edited: 2026-12-05
 
 ifndef::page-context-active[]
 [.page-context.page-context-lead]
@@ -18,6 +18,13 @@ Last updated:: {page-last-edited}
 endif::[]
 
 This page is the index of changelogs across the Dev-Centr documentation hub. Each component keeps its own changelog next to its own pages; this index is the one place to find them all.
+
+== 2026-12-05
+
+=== Facto 0.5.6
+
+* Moved the hub from Facto `v0.5.3` to `v0.5.6`. The theme switch no longer freezes the page and keeps a saved theme when the tab is hidden, search results and the favicon stay correct after a soft navigation, and the header logo and title behave like links.
+* Contrast Check 0.5.0 comes with the pack. Without the optional `ui-check` binary the built-in checks run as before.
 
 == 2026-12-01
 
