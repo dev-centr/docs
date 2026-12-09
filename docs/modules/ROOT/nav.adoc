@@ -8,9 +8,3 @@
 ** xref:docs-site/policy-overlay-and-topic-nav.adoc[Policy overlay & topic nav]
 * xref:nomenclature.adoc[Nomenclature]
 ** xref:glossary.adoc[Glossary]
-*** xref:glossary/user.adoc[user]
-*** xref:glossary/entity.adoc[entity]
-*** xref:glossary/account.adoc[account]
-*** xref:glossary/workspace.adoc[workspace]
-*** xref:glossary/organization.adoc[organization]
-

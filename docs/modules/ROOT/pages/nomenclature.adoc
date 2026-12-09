@@ -1,30 +1,30 @@
 = Nomenclature
-:description: One glossary page per term. Words we will use, and words we refuse to overload, each get a page.
+:description: Naming rules for DevCentr products and criteria for what belongs in the shared glossary.
 :navtitle: Nomenclature
 
-We have to say what we are willing to call things.
-A wrong word is a product decision.
-Account, workspace, and organization each smuggle a different object into the same sentence.
+DevCentr maintains one shared xref:glossary.adoc[Glossary] for product-specific terms so articles can link to a single definition instead of redefining concepts inline.
 
-The glossary is the record.
-One page per term.
-An article that needs the word links to the page.
-It does not redefine it.
+Browse defined terms by section in the xref:glossary.adoc[Glossary].
 
-== Glossary
+== What belongs in the glossary
 
-Browse every term on xref:glossary.adoc[one page].
+The glossary is restricted to terms that require a DevCentr-specific definition:
 
-* xref:glossary/user.adoc[user] -- the login
-* xref:glossary/entity.adoc[entity] -- the thing a user creates or joins, and the thing a plan is applied to
-* xref:glossary/account.adoc[account] -- refused for that second object, because it already means the login selector
-* xref:glossary/workspace.adoc[workspace] -- a place-word for a screen that is not a place
-* xref:glossary/organization.adoc[organization] -- the schema table, not the picker label
+* Define domain abstractions, internal concepts, and specialized product terms whose meaning is not obvious from ordinary English or standard software terminology (for example, xref:glossary/entity.adoc[entity]).
+* Do not add entries for commonplace words such as `user`, `account`, `workspace`, or `organization` when they keep their ordinary meaning—even if another glossary entry references them or a naming policy contrasts them.
+* Write each glossary entry as a self-contained explanation of what the term is. Keep UI copy rules, rejected labels, and migration notes in this Nomenclature guide or in the relevant product specification rather than inside a glossary definition.
 
-The purchase picker says **Choose an entity:**
-That rule is on the entity page.
+== Naming decisions
 
-Confluence does not ship a governed glossary.
-Antora does not highlight these terms inside other pages.
-Those are tools.
-This page is the decision to keep the words in one glossary.
+=== Use `entity` for the ownership and billing unit
+
+DevCentr products distinguish the individual login (`user`) from the ownership unit that holds subscriptions, storage, and shared resources (xref:glossary/entity.adoc[entity]).
+
+* **Purchase and membership pickers** use the label **Choose an entity:** and list every entity the signed-in user can see, disabling any entity the user cannot modify or bill.
+* **Known gap:** https://github.com/LinxPhotos/photo-service/issues/14[linx.photos gift acceptance] currently writes a gifted plan onto the user instead of prompting for an entity.
+
+=== Terms avoided in UI copy
+
+* **Account:** Avoid using *account* for an entity because authentication flows already use *account* for the login/session selector. Sharing the same word makes billing pickers look like sign-in screens.
+* **Workspace:** Avoid *workspace* because it implies a spatial canvas or local file directory rather than an ownership and billing unit.
+* **Organization:** Avoid *organization* in customer-facing pickers because it implies a company or multi-person group, whereas solo users and nonprofits also own entities. Existing `organizations` database tables can keep their schema name until a migration is warranted.
