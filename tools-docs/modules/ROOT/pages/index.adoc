@@ -17,6 +17,9 @@ This component is the **Tools** documentation hub. Each product below is its own
 | xref:rules-manager:index.adoc[Rules Manager]
 | Compose/watch daemon + tray for agent-rules.
 
+| xref:rundock:index.adoc[Rundock]
+| A dock for developers to run, manage, and monitor local instances of software.
+
 | xref:ibex:index.adoc[Ibex]
 | Install Builder EXtension — in-place PATH, installer projects, CI emit.
 

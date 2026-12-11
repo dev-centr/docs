@@ -8,6 +8,7 @@ nav:
 - modules/ROOT/nav.adoc
 - modules/agent-rules/nav.adoc
 - modules/rules-manager/nav.adoc
+- modules/rundock/nav.adoc
 - modules/ibex/nav.adoc
 - modules/msi-generator/nav.adoc
 - modules/install-coordinator/nav.adoc
