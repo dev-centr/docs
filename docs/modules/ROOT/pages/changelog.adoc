@@ -19,6 +19,11 @@ endif::[]
 
 This page is the index of changelogs across the Dev-Centr documentation hub. Each component keeps its own changelog next to its own pages; this index is the one place to find them all.
 
+== 2026-12-12
+
+=== Rolling Facto v0.5 and Valentus v4: nav filter backdrop, wrapping titles, nav scrollbar
+
+* Switched the hub from exact pins Facto `v0.5.13` and Valentus `v4.3.9` to the rolling line tags Facto `v0.5` (currently 0.5.14) and Valentus `v4` (currently 4.3.10), and refreshed the lockfile. The nav tree filter now has an opaque backdrop with no gap above the tree, the nav tree gets a horizontal scrollbar at the top of the section under the filter when deeper levels overflow, content page titles wrap instead of ending in an ellipsis, and on desktop the Source line shares the row with the reading-width control.
 == 2026-12-06
 
 === Facto 0.5.10 and Valentus 4.3.8 late load and smooth fragment jumps
