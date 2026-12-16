@@ -29,6 +29,8 @@ antora:
     - require: ./theme
     # Local dark-mode SVG guard (not part of the compose pack).
     - ./lib/verify-themed-svg-dark-mode.js
+    # Build-time Policy Overlay manifest compiler (merges curated JSON + :page-policy-*: attrs).
+    - ./lib/policy-overlay-compiler.js
     # Compose pack: footer lists "facto-stack" once (hub profile; members are not listed individually).
     - require: '@antora-supplemental/facto-stack'
       profile: hub

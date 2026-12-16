@@ -73,7 +73,7 @@ Investigation on `2026-12-01` traced the bug where Home tree nodes disappear aft
 * [x] Make WebMCP (`document.modelContext`) a mandatory Web Band A baseline across all web designs (including marketing, landing, and docs sites) in `general-knowledge` and `agent-rules`.
 * [x] Diagnose disappearing Home-tree nodes bug across `site-nav-tree`, `soft-nav.js`, and Antora Default UI `01-nav.js`.
 * [x] Fix owner-root collapse on unindexed/cross-referenced subpages and post-SoftNav `hashchange` forest wipe in `antora-supplemental/site-nav-tree` with regression tests (`55/55` passing).
-* [ ] Release `site-nav-tree` v0.6.15, bump `facto-stack`, and update `dev-centr/docs` pin so the hub ships both `76dbfe7` and the new fixes.
+* [x] Release `site-nav-tree` v0.6.15, bump `facto-stack`, and update `dev-centr/docs` pin so the hub ships both `76dbfe7` and the new fixes (shipped in `site-nav-tree` v0.6.15–v0.6.17 and `facto-stack` v0.5.14).
 
 === Phase 1 — Policy Overlay Web Component v1 (2026-12-01)
 
@@ -81,11 +81,11 @@ Investigation on `2026-12-01` traced the bug where Home tree nodes disappear aft
 * [x] Build `<devcentr-policy-overlay>` web component (`supplemental-ui/js/policy-overlay.js`, `supplemental-ui/css/policy-overlay.css`) with desktop right-side hovering companion layout, click-through transparent boundary (`pointer-events: none` shell / `auto` drawer), `Policy` | `About` tabs on populated pages, unpopulated fallback explanation, homepage suppression, SoftNav re-sync, and WebMCP tool registration.
 * [x] Ship precompiled pilot manifest (`supplemental-ui/data/policy-overlay-manifest.json`) covering `agent-operable-web-ui`, `web` delivery class, `recommended-tools`, `web-design-tools`, and `ai-site-design-contract`.
 * [x] Add automated unit tests (`test/policy-overlay.test.js`).
-* [ ] Add build-time Antora extension (`@antora-supplemental/policy-overlay`) to compile policy manifests automatically from `agent-rules` metadata and `:page-policy-id:` AsciiDoc attributes across all hubs.
+* [x] Add build-time Antora extension (`lib/policy-overlay-compiler.js`, ready to extract to `@antora-supplemental/policy-overlay`) to compile policy manifests automatically from curated JSON and `:page-policy-*:` AsciiDoc attributes.
 
 === Phase 2 — Scheduled next week+ (2026-12-08+)
 
-* [ ] Roll out WebMCP (entry-point/navigation + declarative forms + interactive bridges) to existing Dev-Centr and owned web sites (`devcentr.org`, `docs.devcentr.org`, `stack-advisor`, etc.).
+* [x] Roll out WebMCP (entry-point/navigation + interactive bridges) to existing Dev-Centr web designs (`devcentr.org`, `docs.devcentr.org`, `stack-advisor`). Follow-up: upgrade Solid 1.x apps to SolidJS v2.0+ once `@kobalte/core` / SolidStart 2.x migration lands.
 * [ ] Prototype modular multi-article companion pane layout in `valentus-theme` v5 / `antora-solidstart` (side-by-side companion + section-anchored policy notes).
 * [ ] Implement topic-scoped Diátaxis tabs (`Reference` | `How-to` | `Tutorials` | `Explanation` | `Policy`) with multi-topic How-to/Tutorial cross-indexing.
 * [ ] Implement topic-first nav hierarchy with surgical lazy DOM mounting/unmounting backed by precompiled JSON nav manifest while preserving static crawlable top-level links and Lunr/search-chat indexing.
