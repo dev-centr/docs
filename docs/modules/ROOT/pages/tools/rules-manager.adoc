@@ -1,16 +1,16 @@
-= Rules Manager
-:description: Portal stub for the rules-manager Antora component.
+= Agent Rules Manager
+:description: Portal stub for the agent-rules-manager Antora component (formerly rules-manager).
 
-Compose and watch agent-rules: D `rulesd` daemon + Electron tray UI.
+Headless engine (`agent-rules`), CLI, and Tauri v2 + SolidJS 2 desktop manager for layered agent rules, skills, and AgentWorkspace.
 
 Full component docs::
-xref:tools:rules-manager:index.adoc[Rules Manager]
+xref:tools:rules-manager:index.adoc[Agent Rules Manager]
 
 Repository::
-https://github.com/dev-centr/rules-manager
+https://github.com/dev-centr/agent-rules-manager
 
 == Highlights
 
-* Marker compose for global vs machine agent-rules sections
-* File watch + localhost JSON IPC
-* Tray UI across Windows, macOS, and common Linux desktops
+* 9-layer rules explorer, pre-pull supply-chain guard, and deterministic skill junction sync
+* Daemon-free `agent-rules bootstrap`, workspace virtual mounts, and CLI/HTTP/UTCP/MCP aggregation
+* Loopback HTTP + SSE, named pipe / UDS IPC, and Tauri v2 + SolidJS 2 desktop UI across Windows, macOS, and Linux

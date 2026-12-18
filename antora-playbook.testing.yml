@@ -120,7 +120,7 @@ content:
       branches: HEAD
       start_path: docs
       worktrees: true
-    - url: ../rules-manager
+    - url: ../agent-rules-manager
       branches: HEAD
       start_path: docs
       worktrees: true
