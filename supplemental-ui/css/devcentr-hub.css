@@ -203,16 +203,28 @@ html[data-theme="dark"] {
   font-size: 0.95em;
 }
 .doc .lifecycle-status-active {
-  color: var(--valentus-admonition-tip, #059669);
+  color: #1f6f2b;
 }
 .doc .lifecycle-status-deprecated {
-  color: var(--valentus-admonition-warning, #d97706);
+  color: #9a5200;
 }
 .doc .lifecycle-status-expired {
-  color: var(--valentus-admonition-important, #dc2626);
+  color: #b91c1c;
 }
 .doc .lifecycle-status-unknown {
-  color: var(--valentus-admonition-note, #2563eb);
+  color: #165ec0;
+}
+html.dark-theme .doc .lifecycle-status-active {
+  color: #5cd666;
+}
+html.dark-theme .doc .lifecycle-status-deprecated {
+  color: #f5a623;
+}
+html.dark-theme .doc .lifecycle-status-expired {
+  color: #f87171;
+}
+html.dark-theme .doc .lifecycle-status-unknown {
+  color: #60a5fa;
 }
 
 /* Wide AsciiDoc tables: scroll wrapper (not the table) — Antora Zulip guidance */
