@@ -1,4 +1,4 @@
-import { upgradeThemedSvgImages } from './vendor/themed-svg-element.js'
+import { upgradeThemedSvgImages } from './themed-svg-element.js'
 
 function upgradeMarkedDiagrams() {
   document.querySelectorAll('.imageblock.themed-svg img').forEach((image) => {
