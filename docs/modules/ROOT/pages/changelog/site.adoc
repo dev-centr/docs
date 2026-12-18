@@ -1,0 +1,94 @@
+= Docs Site Changelog
+:navtitle: Docs Site
+:changelog-scope: site
+:description: Changes to the Dev-Centr documentation hub itself — Antora build, Facto stack extensions, Valentus UI theme, contrast checks, and page navigation.
+:keywords: changelog, docs site changelog, facto-stack, valentus, antora, contrast-check
+
+Changes to the Dev-Centr documentation hub infrastructure (`dev-centr/docs`, Facto stack, Valentus theme, link validation, and navigation). For org-wide milestones see xref:changelog/org.adoc[Org-wide Changelog]; for the auto-aggregated combined view see xref:changelog.adoc[Combined Changelog].
+
+== 2026-12-18
+
+=== Four-scope changelog architecture and combined hub timeline
+
+* Separated the hub changelog system into explicit **Org** (`changelog/org.adoc`), **Docs Site** (`changelog/site.adoc`), **Project Components**, and **Satellite Repositories** (`satellites.yml`) scopes powered by `@antora-supplemental/changelog-aggregator` (`facto-stack` `v0.5.18`).
+* Removed the retired `dev-centr/equivalence-engine-action` component (merged into `dev-centr/equivalence-engine`) and replaced the `org-wide.adoc` path with `changelog/org.adoc` (preserving aliases).
+
+== 2026-12-12
+
+=== Rolling Facto v0.5 and Valentus v4: nav filter backdrop, wrapping titles, nav scrollbar
+
+* Switched the hub from exact pins Facto `v0.5.13` and Valentus `v4.3.9` to the rolling line tags Facto `v0.5` (currently 0.5.14) and Valentus `v4` (currently 4.3.10), and refreshed the lockfile. The nav tree filter now has an opaque backdrop with no gap above the tree, the nav tree gets a horizontal scrollbar at the top of the section under the filter when deeper levels overflow, content page titles wrap instead of ending in an ellipsis, and on desktop the Source line shares the row with the reading-width control.
+
+== 2026-12-06
+
+=== Facto 0.5.10 and Valentus 4.3.8 late load and smooth fragment jumps
+
+* Moved the hub from Facto `v0.5.9` and Valentus `v4.3.7` to Facto `v0.5.10` and Valentus `v4.3.8`. A soft navigation to a deep heading no longer jumps back to the top when the window load event fires after diagrams finish, and the heading stays lined up after late image layout even when the page uses smooth scrolling.
+
+=== Facto 0.5.9 and Valentus 4.3.7 keyword links and deep heading jumps
+
+* Moved the hub from Facto `v0.5.8` and Valentus `v4.3.6` to Facto `v0.5.9` and Valentus `v4.3.7`. Keyword landing pages keep article links on this site, and article titles no longer show literal HTML tags. A soft navigation to a deep heading on a page with diagrams stays on that heading after the images load. A direct hash load uses the same header clearance as a TOC click.
+
+=== Facto 0.5.8 and Valentus 4.3.6 heading jumps
+
+* Moved the hub from Facto `v0.5.7` and Valentus `v4.3.5` to Facto `v0.5.8` and Valentus `v4.3.6`. A same-page heading or TOC hash no longer reloads the article or hides the target under the sticky header.
+
+=== Valentus 4.3.5 fragment jumps
+
+* Moved the UI bundle from Valentus `v4.3.3` to `v4.3.5`. Hash URLs and in-article heading links no longer throw when the page has no Default UI toolbar. Keyword pill links were already correct at `/home/keywords`.
+
+=== Facto 0.5.7
+
+* Moved the hub from Facto `v0.5.6` to `v0.5.7`. A page restored with Back or Forward shows the saved light or dark choice, and a soft navigation to a page missing from the sidebar no longer leaves the previous page marked as current.
+
+=== Facto 0.5.6
+
+* Moved the hub from Facto `v0.5.3` to `v0.5.6`. The theme switch no longer freezes the page and keeps a saved theme when the tab is hidden, search results and the favicon stay correct after a soft navigation, and the header logo and title behave like links.
+* Contrast Check 0.5.0 comes with the pack. Without the optional `ui-check` binary the built-in checks run as before.
+
+=== Vibrato checkout folder
+
+* The hive checkout next to this repo is `vibrato`, the same name as the GitHub repository `dev-centr/vibrato`.
+* Local testing builds use that folder: `../vibrato` in `antora-playbook.testing.yml`.
+* Detail: xref:changelog-details/2026-12-05 - vibrato-checkout-folder.adoc[Vibrato checkout folder].
+
+== 2026-12-01
+
+=== Cloudflare Access uses Private Docs Login
+
+* The Tools stub for Cloudflare Access sends GitHub readers through Private Docs Login. It does not describe a per-team GitHub OAuth app.
+* Detail: xref:changelog-details/2026-12-01 - cloudflare-access-private-docs-login.adoc[Cloudflare Access uses Private Docs Login].
+
+=== Vibrato checkout path
+
+* Local hub builds resolved DevCentr Vibrato from GitHub `dev-centr/vibrato` to the checkout folder `devcentr-vibrato`.
+* Detail: xref:changelog-details/2026-12-01 - vibrato-checkout-path.adoc[Vibrato checkout path].
+
+== 2026-11-25
+
+=== Contrast check carries pages over
+
+* Deploy failed on every run since 2026-11-19 because the contrast check had more changed pages than its ten-minute limit allowed. Each failure kept the old baseline, so the backlog grew.
+* Facto 0.5.3 audits representatives first, then one changelog-details page for the group, then carried-over and recently changed pages. It stops at a soft budget and saves the unchecked pages for the next run instead of failing.
+* The link validator skips reserved example hosts such as `.invalid`.
+* Detail: xref:changelog-details/2026-11-25 - contrast-check-carry-over.adoc[Contrast check carries pages over].
+
+=== Architecture and Git AI pages rehomed
+
+* UI-heavy web applications, subscription management platforms, and Git AI attribution in guest repositories now live in General Knowledge. This hub keeps page aliases for the old Home URLs.
+* Detail: xref:changelog-details/2026-11-25 - architecture-git-ai-rehome.adoc[Architecture and Git AI pages rehomed].
+
+== 2026-11-19
+
+=== Private docs login how-to
+
+* private-docs-login is a Tools content source. The how-to URL the playbook serves is https://docs.devcentr.org/tools/private-docs-login/how-to/ . This hub build publishes that page.
+* Deploy accepts `docs-source-updated` so a content repository can request a rebuild.
+* Detail: xref:changelog-details/2026-11-19 - private-docs-login-how-to.adoc[Private docs login how-to].
+
+== 2026-11-15
+
+=== README contents list
+
+* The README contents list now sits under the header inside the expander.
+* Detail: xref:changelog-details/2026-11-15 - readme-contents-list.adoc[README contents list].

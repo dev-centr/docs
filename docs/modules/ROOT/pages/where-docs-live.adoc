@@ -27,23 +27,29 @@ This site (docs.devcentr.org) is built by the link:https://github.com/dev-centr/
 * **scriptbook** — PlayTime engine + Scriptbook app: play CentrMark `.cmk` playbooks (intents, not shell translation). xref:tools:scriptbook:index.adoc[Scriptbook] · xref:general-knowledge::explanation/infrastructure/abstract-playbooks.adoc[Abstract playbooks].
 * **equivalence-engine** — Catalog lookup and code-domain rewrites. Host Awareness bake is CI-time; runtime PlayTime must not ask it what OS it is. xref:tools:equivalence-engine:index.adoc[Equivalence Engine].
 
-Org-wide roadmap and changelog live here in the **docs** repo so they stay in one place across all projects. Repo-specific task lists (e.g. devcentr's root `TODO.adoc`) remain in each repository for day-to-day work; the central xref:todo-roadmap.adoc[Todo & Roadmap] summarizes themes and the xref:changelog/org-wide.adoc[Org-wide Changelog] records notable updates.
+Org-wide roadmap and changelog live here in the **docs** repo so they stay in one place across all projects. Repo-specific task lists (e.g. devcentr's root `TODO.adoc`) remain in each repository for day-to-day work; the central xref:todo-roadmap.adoc[Todo & Roadmap] summarizes themes and the xref:changelog/org.adoc[Org-wide Changelog] records notable updates.
 
-== Timelines: org-wide changelog vs per-component changelogs
+== Timelines: four changelog scopes
 [#timelines-activity-log-vs-changelog]
 
 [cols="1,2",options="header"]
 |===
 | Page | Scope
 
-| xref:changelog.adoc[Home · Changelog Index]
-| Index of every changelog in the hub; its first entry is the Org-wide Changelog.
+| xref:changelog.adoc[Home · Combined Changelog]
+| Auto-aggregated combined timeline and directory across all four scopes (`/changelog-feed.json`).
 
-| xref:changelog/org-wide.adoc[Home · Org-wide Changelog]
-| Org-wide digest across all hub projects (canonical). The former Activity Log; `/home/activity-log/` aliases here.
+| xref:changelog/org.adoc[Home · Org-wide Changelog]
+| Org-wide milestones, consolidations, and cross-project decisions (`:changelog-scope: org`). `/home/activity-log/` and `/home/changelog/org-wide/` alias here.
+
+| xref:changelog/site.adoc[Home · Docs Site Changelog]
+| Docs hub build, Facto stack extensions, Valentus UI theme, and navigation updates (`:changelog-scope: site`).
 
 | `\{component}/changelog` (e.g. xref:platforms:devcentr:changelog.adoc[DevCentr Changelog])
-| Per-component app and docs shipping notes.
+| Per-component app and docs shipping notes (`:changelog-scope: component`).
+
+| Satellite repositories (`docs/satellites.yml`)
+| Standalone repos without their own Antora component keep a canonical root `CHANGELOG.adoc` cross-linked to the hub (`:changelog-scope: satellite`).
 |===
 
 == Navigation vs component selector

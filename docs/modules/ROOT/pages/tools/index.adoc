@@ -25,7 +25,6 @@ These tools are original works developed as part of this ecosystem.
 * xref:tools/scriptbook.adoc[Scriptbook]
 * xref:tools:private-docs-login:index.adoc[Private docs login]
 * xref:tools/equivalence-engine.adoc[Equivalence Engine]
-* xref:tools/equivalence-engine-action.adoc[Equivalence Engine Action]
 * xref:tools/libequivalence.adoc[libequivalence]
 * xref:tools/equivalence-rules-code.adoc[Equivalence Rules: Code]
 * xref:tools/equivalence-rules-filesystem.adoc[Equivalence Rules: Filesystem]

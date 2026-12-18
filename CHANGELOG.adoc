@@ -1,8 +1,9 @@
 = Changelog
 
-The changelog for this repository lives in the Antora docs:
+Canonical changelog history for the Dev-Centr hub and organization lives in Antora docs:
 
-* Published: https://docs.devcentr.org/home/changelog/org-wide/
-* Source: link:docs/modules/ROOT/pages/changelog/org-wide.adoc[`docs/modules/ROOT/pages/changelog/org-wide.adoc`]
+* Combined Changelog (auto-aggregated):: https://docs.devcentr.org/home/changelog/ (`docs/modules/ROOT/pages/changelog.adoc`)
+* Org-wide Changelog:: https://docs.devcentr.org/home/changelog/org/ (link:docs/modules/ROOT/pages/changelog/org.adoc[`docs/modules/ROOT/pages/changelog/org.adoc`])
+* Docs Site Changelog:: https://docs.devcentr.org/home/changelog/site/ (link:docs/modules/ROOT/pages/changelog/site.adoc[`docs/modules/ROOT/pages/changelog/site.adoc`])
 
 Older reports and saved prompts: `docs/modules/ROOT/pages/changelog-details/history/`.

@@ -3,7 +3,7 @@
 :hide-page:
 :page-revdate: 2026-02-13
 
-NOTE: Historical artifact kept for context (2026-02-13). Formerly `DOCS_STRATEGY.md` at the repo root; moved here on 2026-10-25. Content may be out of date. See xref:changelog/org-wide.adoc[Org-wide Changelog] for current state.
+NOTE: Historical artifact kept for context (2026-02-13). Formerly `DOCS_STRATEGY.md` at the repo root; moved here on 2026-10-25. Content may be out of date. See xref:changelog/org.adoc[Org-wide Changelog] for current state.
 
 This document outlines the organization of documentation across the `dev-centr` repositories. The goal is to maintain documentation close to the code while presenting a unified portal to the user via Antora.
 

@@ -1,10 +1,19 @@
 = Org-wide Changelog
 :navtitle: Org-wide Changelog
+:changelog-scope: org
 :description: Notable changes and updates across Dev-Centr documentation and projects.
 :keywords: changelog, org-wide changelog, hub activity, activity log, release notes, shipping notes
-:page-aliases: home::activity-log.adoc
+:page-aliases: home::activity-log.adoc, home::changelog/org-wide.adoc
 
-This page is the org-wide changelog: significant documentation and project activity across Dev-Centr. New entries are added at the top. For per-component shipping notes, see the xref:../changelog.adoc[Changelog Index]; for release tags, see repository tags and release notes.
+This page is the org-wide changelog: significant documentation, repository, and cross-project milestones across Dev-Centr. New entries are added at the top. For Docs Site changes see xref:changelog/site.adoc[Docs Site Changelog]; for the auto-aggregated combined view across all scopes see xref:../changelog.adoc[Combined Changelog].
+
+== 2026-12-18
+
+=== Four-scope changelogs, repo consolidations, and desktop/DUI wave
+
+* **4-Scope Changelog Architecture:** Adopted `@antora-supplemental/changelog-aggregator` (`facto-stack` `v0.5.18`) across the docs hub, distinguishing **Org** (`changelog/org.adoc`), **Docs Site** (`changelog/site.adoc`), **Project Components**, and **Satellite Repositories** (`satellites.yml`), with `/changelog-feed.json` emitted at publish time.
+* **Repository consolidations:** Renamed `dev-centr/coordination` to `dev-centr/interagent-coordinator` (`v0.1.0`), merged `dev-centr/equivalence-engine-action` into `dev-centr/equivalence-engine` (`v1.4.0`), moved `d-emoji` to `dlang-supplemental/d-emoji` (`v0.1.0`), consolidated `antigravity-auto-accept`, and retired `dev-centr/antora` in favor of the personal GitLab fork.
+* **Desktop & DUI updates:** Shipped `dev-centr/chat-atlas` `v0.1.3` (ClearType DIB text metric alignment + context menus) and `dev-centr/themed-svg-studio` `v0.1.2`.
 
 == 2026-11-25
 

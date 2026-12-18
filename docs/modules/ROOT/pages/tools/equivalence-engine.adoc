@@ -1,7 +1,8 @@
 = Equivalence Engine
 :description: Portal stub for Equivalence Engine under the Tools component.
+:page-aliases: home::tools/equivalence-engine-action.adoc
 
-Catalog lookup (CLI / filesystem intents) and version-path rewrites (`code` domain). Host Awareness bake is CI-time. Runtime PlayTime must not ask this engine what OS it is.
+Catalog lookup (CLI / filesystem intents), GitHub Action integration (`uses: dev-centr/equivalence-engine@v1`), and version-path rewrites (`code` domain). Host Awareness bake is CI-time. Runtime PlayTime must not ask this engine what OS it is.
 
 Full component docs::
 xref:tools:equivalence-engine:index.adoc[Equivalence Engine]

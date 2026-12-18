@@ -63,6 +63,7 @@ antora:
     - require: '@antora-supplemental/page-context/antora'
       component: home
       path: keywords
+    - require: '@antora-supplemental/changelog-aggregator'
     - require: '@antora-supplemental/mermaid-client/antora'
       # CDN default; extensions inject chrome once (do not mirror into supplemental-ui)
     - require: '@antora-supplemental/diagram-lightbox'

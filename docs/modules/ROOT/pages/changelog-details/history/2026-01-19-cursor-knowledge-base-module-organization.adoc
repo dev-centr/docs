@@ -3,7 +3,7 @@
 :hide-page:
 :page-revdate: 2026-01-19
 
-NOTE: Historical artifact kept for context (2026-01-19). Formerly `cursor_knowledge_base_module_organization.md` at the repo root; moved here on 2026-10-25. Content may be out of date. See xref:changelog/org-wide.adoc[Org-wide Changelog] for current state.
+NOTE: Historical artifact kept for context (2026-01-19). Formerly `cursor_knowledge_base_module_organization.md` at the repo root; moved here on 2026-10-25. Content may be out of date. See xref:changelog/org.adoc[Org-wide Changelog] for current state.
 
 [source,text]
 --------------------------------------------------------------------------------

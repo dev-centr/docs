@@ -40,10 +40,6 @@ suppressions:
     reason: Private member documentation repository; requires an authorized GitHub session
   - url: https://github.com/dev-centr/hive-watch
     reason: Verified private source repository; requires an authorized GitHub session
-  - url: https://github.com/dev-centr/antora
-    reason: Verified private Antora fork; requires an authorized GitHub session
-  - url: https://github.com/dev-centr/antora/tree/feature/page-level-version-selector
-    reason: Branch in the verified private Antora fork; requires an authorized GitHub session
   - url: https://github.com/FoodTruckNerdz/infra
     reason: Verified private infrastructure example; requires an authorized GitHub session
   - url: https://github.com/nonprofit-resources/infra

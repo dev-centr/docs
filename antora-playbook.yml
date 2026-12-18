@@ -153,9 +153,6 @@ content:
     - url: https://github.com/dev-centr/equivalence-engine.git
       branches: HEAD
       start_path: docs
-    - url: https://github.com/dev-centr/equivalence-engine-action.git
-      branches: HEAD
-      start_path: docs
     - url: https://github.com/dev-centr/libequivalence.git
       branches: HEAD
       start_path: docs

@@ -19,7 +19,6 @@ nav:
 - modules/fixnow-dev/nav.adoc
 - modules/scriptbook/nav.adoc
 - modules/equivalence-engine/nav.adoc
-- modules/equivalence-engine-action/nav.adoc
 - modules/libequivalence/nav.adoc
 - modules/equivalence-rules-code/nav.adoc
 - modules/equivalence-rules-filesystem/nav.adoc
