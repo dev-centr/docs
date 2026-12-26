@@ -115,7 +115,7 @@ link:#readme-top[back to top]
 
 === Getting Started (Local Development)
 
-Clone content repos anywhere on your machine (hive layout under `%code%/github.com/dev-centr/…` works). Add each repo's `.antora-src-*` marker (or rely on the hive path heuristic). Start local Kroki, then build:
+Clone content repos anywhere on your machine (hive layout under `%CODE_ROOT%/github.com/dev-centr/…` works). Add each repo's `.antora-src-*` marker (or rely on the hive path heuristic). Start local Kroki, then build:
 
 [source,powershell]
 ----

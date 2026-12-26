@@ -6,6 +6,12 @@
 
 Changes to the Dev-Centr documentation hub infrastructure (`dev-centr/docs`, Facto stack, Valentus theme, link validation, and navigation). For org-wide milestones see xref:changelog/org.adoc[Org-wide Changelog]; for the auto-aggregated combined view see xref:changelog.adoc[Combined Changelog].
 
+== 2026-12-25
+
+=== Hive root examples use CODE_ROOT
+
+* The local-build README now describes hive clones under `%CODE_ROOT%/github.com/dev-centr/`.
+
 == 2026-12-18
 
 === Four-scope changelog architecture and combined hub timeline
