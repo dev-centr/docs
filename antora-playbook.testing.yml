@@ -67,6 +67,10 @@ antora:
     - require: '@antora-supplemental/mermaid-client/antora'
       # CDN default; extensions inject chrome once (do not mirror into supplemental-ui)
     - require: '@antora-supplemental/diagram-lightbox'
+    - require: '@antora-supplemental/wiki-bridge'
+      wikiUrl: https://wiki.devcentr.org
+      wikiTitle: DevCentr Wiki
+      wikiLabel: Wiki
 content:
   sources:
     - url: .

@@ -15,6 +15,9 @@ importers:
       '@antora-supplemental/facto-stack':
         specifier: github:antora-supplemental/facto-stack#v0.5
         version: https://codeload.github.com/antora-supplemental/facto-stack/tar.gz/813154f9af622ee05ac5e0cf1b672a96c45b2fa8(@antora/site-generator@3.1.14)(@asciidoctor/core@2.2.9)
+      '@antora-supplemental/wiki-bridge':
+        specifier: github:antora-supplemental/antora-wiki#wiki-bridge-v0.2.3&path:packages/antora-wiki-extension
+        version: https://codeload.github.com/antora-supplemental/antora-wiki/tar.gz/6ae113ce9c1cce1c409ef1a217e9ef5326298fcb#path:packages/antora-wiki-extension
       '@biomejs/biome':
         specifier: ^2.3.11
         version: 2.3.11
@@ -61,15 +64,15 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@antora-supplemental/asciidoctor-emoji-literals@https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4':
-    resolution: {tarball: https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4}
+  '@antora-supplemental/asciidoctor-emoji-literals@https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/f5d7faddb6ac4666a7ae7352e069b87a3571c563':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/f5d7faddb6ac4666a7ae7352e069b87a3571c563}
     version: 0.1.0
     peerDependencies:
       '@asciidoctor/core': '>=2.2 <4.0'
       asciidoctor-emoji: '>=0.5.0 <1.0.0'
 
-  '@antora-supplemental/build-stack@https://codeload.github.com/antora-supplemental/build-stack/tar.gz/8e71d388b76e1827915ce21f0a092800aac45358':
-    resolution: {tarball: https://codeload.github.com/antora-supplemental/build-stack/tar.gz/8e71d388b76e1827915ce21f0a092800aac45358}
+  '@antora-supplemental/build-stack@https://codeload.github.com/antora-supplemental/build-stack/tar.gz/0752856241b0fe5e2ab72a0995b48dec0fbfd60a':
+    resolution: {tarball: https://codeload.github.com/antora-supplemental/build-stack/tar.gz/0752856241b0fe5e2ab72a0995b48dec0fbfd60a}
     version: 0.1.2
     engines: {node: '>=18'}
     peerDependencies:
@@ -310,6 +313,11 @@ packages:
     engines: {node: '>=18'}
     peerDependencies:
       '@antora/site-generator': '>=3.1.0'
+
+  '@antora-supplemental/wiki-bridge@https://codeload.github.com/antora-supplemental/antora-wiki/tar.gz/6ae113ce9c1cce1c409ef1a217e9ef5326298fcb#path:packages/antora-wiki-extension':
+    resolution: {path: packages/antora-wiki-extension, tarball: https://codeload.github.com/antora-supplemental/antora-wiki/tar.gz/6ae113ce9c1cce1c409ef1a217e9ef5326298fcb}
+    version: 0.2.3
+    engines: {antora: ^3.1.0, node: '>=20'}
 
   '@antora/asciidoc-loader@3.1.14':
     resolution: {integrity: sha512-4xxisnoBFrlLNY6f3xZtyyfgm+tBLsqesTcEStfc8jtXUMYJ4b2DWIzo1vULmxvZ7yY5+Q7YqEvS5o6kIWAG0A==}
@@ -1896,12 +1904,12 @@ snapshots:
     dependencies:
       js-yaml: 4.3.3
 
-  '@antora-supplemental/asciidoctor-emoji-literals@https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))':
+  '@antora-supplemental/asciidoctor-emoji-literals@https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/f5d7faddb6ac4666a7ae7352e069b87a3571c563(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))':
     dependencies:
       '@asciidoctor/core': 2.2.9
       asciidoctor-emoji: 0.5.0(@asciidoctor/core@2.2.9)
 
-  '@antora-supplemental/build-stack@https://codeload.github.com/antora-supplemental/build-stack/tar.gz/8e71d388b76e1827915ce21f0a092800aac45358(@antora/site-generator@3.1.14)':
+  '@antora-supplemental/build-stack@https://codeload.github.com/antora-supplemental/build-stack/tar.gz/0752856241b0fe5e2ab72a0995b48dec0fbfd60a(@antora/site-generator@3.1.14)':
     dependencies:
       '@antora/site-generator': 3.1.14
 
@@ -1949,8 +1957,8 @@ snapshots:
       '@antora-supplemental/antora-local-content-sources': https://codeload.github.com/antora-supplemental/antora-local-content-sources/tar.gz/66a29aa524961b4038f31d37e1a37e8eb0970770
       '@antora-supplemental/antora-search-chat': https://codeload.github.com/antora-supplemental/antora-search-chat/tar.gz/0191859dec4fb22bea4f58787946fc7b9d31b88f(@antora/lunr-extension@1.0.0-alpha.13)
       '@antora-supplemental/article-zones': https://codeload.github.com/antora-supplemental/article-zones/tar.gz/98739f9cac349b014eee96da0eef4d23cfa8709c(@antora/site-generator@3.1.14)
-      '@antora-supplemental/asciidoctor-emoji-literals': https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/8ea47bbd75ad2be87273e6b3bf45cc96ff92c1a4(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))
-      '@antora-supplemental/build-stack': https://codeload.github.com/antora-supplemental/build-stack/tar.gz/8e71d388b76e1827915ce21f0a092800aac45358(@antora/site-generator@3.1.14)
+      '@antora-supplemental/asciidoctor-emoji-literals': https://codeload.github.com/antora-supplemental/asciidoctor-emoji-literals/tar.gz/f5d7faddb6ac4666a7ae7352e069b87a3571c563(@asciidoctor/core@2.2.9)(asciidoctor-emoji@0.5.0(@asciidoctor/core@2.2.9))
+      '@antora-supplemental/build-stack': https://codeload.github.com/antora-supplemental/build-stack/tar.gz/0752856241b0fe5e2ab72a0995b48dec0fbfd60a(@antora/site-generator@3.1.14)
       '@antora-supplemental/changelog-aggregator': https://codeload.github.com/antora-supplemental/changelog-aggregator/tar.gz/727e207a775f14e7c0e96750b430e3687323cb12(@antora/site-generator@3.1.14)
       '@antora-supplemental/chassis-compose': https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/462e2838ade191a9698defa3fcd9f3f662d7e297#path:packages/chassis-compose(@antora/site-generator@3.1.14)
       '@antora-supplemental/contrast-check': https://codeload.github.com/antora-supplemental/antora-ui-chassis/tar.gz/59817cc2f02f591ba32585456b4e84a02d65c7b0#path:packages/contrast-check
@@ -2081,6 +2089,8 @@ snapshots:
   '@antora-supplemental/unversioned-component-urls@https://codeload.github.com/antora-supplemental/antora-unversioned-component-urls/tar.gz/98b806dbae2a655a37219cdd9fea9b31b95b04c0(@antora/site-generator@3.1.14)':
     dependencies:
       '@antora/site-generator': 3.1.14
+
+  '@antora-supplemental/wiki-bridge@https://codeload.github.com/antora-supplemental/antora-wiki/tar.gz/6ae113ce9c1cce1c409ef1a217e9ef5326298fcb#path:packages/antora-wiki-extension': {}
 
   '@antora/asciidoc-loader@3.1.14':
     dependencies:

@@ -82,6 +82,10 @@ antora:
         enabled: true
       diagramLightbox:
         enabled: true
+    - require: '@antora-supplemental/wiki-bridge'
+      wikiUrl: https://wiki.devcentr.org
+      wikiTitle: DevCentr Wiki
+      wikiLabel: Wiki
 content:
   sources:
     - url: .
