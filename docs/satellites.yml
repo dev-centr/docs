@@ -84,3 +84,10 @@ satellites:
     url: https://github.com/dev-centr/homebrew-tap
     changelogUrl: https://github.com/dev-centr/homebrew-tap
     section: Packaging
+  - repo: dev-centr/git-gud
+    title: Git-GUD
+    url: https://github.com/dev-centr/git-gud
+    changelogUrl: https://github.com/dev-centr/git-gud/blob/main/CHANGELOG.adoc
+    section: Reference & Guides
+    latestDate: "2026-12-30"
+    summary: "Migrated Git-GUD from git-gud.info to git-gud.devcentr.org on SolidJS 2.0 and @hci-nerdz/cult-ui-solid (v2.0.0)."
