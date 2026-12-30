@@ -82,4 +82,5 @@ Public xref:general-knowledge::tutorials/onboarding.adoc[Developer onboarding] l
 == Living companion wiki (`wiki.devcentr.org`)
 
 Fast-changing developer reference catalogs, vendor comparison tables, and curated lists live on wiki:Main_Page[DevCentr Wiki] (`https://wiki.devcentr.org`), wired into both this public hub and the private member site (`privateDocs: true`) via `@antora-supplemental/wiki-bridge`.
+The wiki defaults to the **Modern** theme (Slate & Teal) with a top-bar **[Modern | Classic]** switcher to toggle **Classic (MediaWiki Vector 2022)** anytime (also available directly via `?ui=modern` / `?ui=classic` and the companion wiki footer links).
 Normative product specs, tutorials, approved policies, and changelogs remain deterministic inside Git-backed Antora 3 builds.
