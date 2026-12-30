@@ -6,6 +6,12 @@
 
 Changes to the Dev-Centr documentation hub infrastructure (`dev-centr/docs`, Facto stack, Valentus theme, link validation, and navigation). For org-wide milestones see xref:changelog/org.adoc[Org-wide Changelog]; for the auto-aggregated combined view see xref:changelog.adoc[Combined Changelog].
 
+== 2026-12-29
+
+=== Aggregate both DevHome and Vibrato under Platforms
+
+* Updated the playbooks and `platforms-docs` descriptor to aggregate both `dev-centr/devhome.git` (module `devcentr`) and `dev-centr/vibrato.git` (module `vibrato`) under the shared `platforms` component after the DevHome/Vibrato repository split.
+
 == 2026-12-25
 
 === Hive root examples use CODE_ROOT

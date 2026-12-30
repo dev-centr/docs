@@ -10,12 +10,22 @@ Welcome to the documentation hub for DevCentr projects. Pick a tile to open guid
 [.tile]
 ====
 [.title]
-image:devcentr-logo.svg[DevCentr,48,48] DevCentr
+image:devcentr-logo.svg[DevHome,48,48] DevHome
 
 Main developer tooling and project management app - a Development Orchestration Suite (DOS). DevOps is one facet of the suite.
 Includes: onboarding, Flutter/Tailwind setup, and Git management guides.
 
-xref:platforms:devcentr:index.adoc[Explore DevCentr docs]
+xref:platforms:devcentr:index.adoc[Explore DevHome docs]
+====
+
+[.tile]
+====
+[.title]
+Vibrato
+
+Standalone AI and vibe-coding workspace extracted from DevHome — Rules Editor, Chat Search, Agent Tasks, Extensions Catalog, AI Config, and Context7.
+
+xref:platforms:vibrato:index.adoc[Explore Vibrato docs]
 ====
 --
 

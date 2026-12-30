@@ -77,6 +77,10 @@ content:
       branches: HEAD
       start_path: docs
       worktrees: true
+    - url: ../devhome
+      branches: HEAD
+      start_path: docs
+      worktrees: true
     - url: ../vibrato
       branches: HEAD
       start_path: docs
