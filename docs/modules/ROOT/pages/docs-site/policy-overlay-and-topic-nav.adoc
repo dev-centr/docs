@@ -5,7 +5,7 @@
 :page-usage-context: Architecture RFC and live implementation checklist on the Dev-Centr docs hub
 :page-orig-author: Ryan Johnson
 :page-last-author: name=Ryan Johnson; harness=Antigravity; model=Gemini 4 Neon
-:page-last-edited: 2026-12-01
+:page-last-edited: 2026-12-31
 
 This document specifies two progressive phases for separating **durable technical documentation** from **house usage policy**, and for evolving the Antora docs shell from a single-pane Diátaxis tree toward a **topic-first, companion-capable reader**.
 
@@ -50,6 +50,13 @@ Requires a major revision to `valentus-theme` / `antora-ui-chassis` (or lands na
 * **Wiki** carries a **survey / "about this concept"** tone—exploratory, broad, context-setting, and often non-normative (especially in mathematics or broad domain surveys).
 * In Diátaxis, the "about / mental model / why" role belongs to **Explanation** rather than blurring Reference into a wiki. Under a topic-first layout, each topic's landing page can act as a concise **Topic Overview / Reference** (authoritative core + clean table of facts), while deeper background lives under the topic's **Explanation** tab and house defaults live under **Policy**.
 
+=== Simple / Technical reading-level split mode
+
+Rather than blending beginner orientation and dense engineering specifics into one hybrid paragraph, documentation pages can split prose into explicit **In Plain English** and **How It Works (Technical)** (or **Technical Architecture**) sections.
+
+* **Antora Phase 2 / `antora-solidstart`:** Expose a lightweight reading-level switch (`Simple` | `Technical` | `Both`) or side-by-side companion lens over those section boundaries (persisted via `page-state` / `UiBus`), while keeping both sections rendered in static HTML so `web-crawlability` and browser search stay intact.
+* **Wiki boundary (`antora-wiki`):** Defer interactive split-mode UI in `antora-wiki` for now. Flat encyclopedia-style wiki articles adopt the same `== In Plain English` and `== Technical Architecture` headings so they read cleanly under the lightweight AsciiDoc parser today and stay structurally upgradeable later.
+
 === Topic-first hierarchy & surgical lazy nav DOM
 
 * Replace top-level Diátaxis folders (`Tutorials`, `How-to`, `Reference`, `Explanation`) with a **topic hierarchy** at the top of the nav tree.
@@ -89,3 +96,4 @@ Investigation on `2026-12-01` traced the bug where Home tree nodes disappear aft
 * [ ] Prototype modular multi-article companion pane layout in `valentus-theme` v5 / `antora-solidstart` (side-by-side companion + section-anchored policy notes).
 * [ ] Implement topic-scoped Diátaxis tabs (`Reference` | `How-to` | `Tutorials` | `Explanation` | `Policy`) with multi-topic How-to/Tutorial cross-indexing.
 * [ ] Implement topic-first nav hierarchy with surgical lazy DOM mounting/unmounting backed by precompiled JSON nav manifest while preserving static crawlable top-level links and Lunr/search-chat indexing.
+* [ ] Prototype a reading-level split mode (`Simple` | `Technical` | `Both` toggle or companion lens) over explicit `In Plain English` / `Technical` sections while preserving full static HTML crawlability (keep interactive split modes deferred in `antora-wiki` for now).
