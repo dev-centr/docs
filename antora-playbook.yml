@@ -193,6 +193,9 @@ content:
     - url: https://github.com/dev-centr/identity.git
       branches: HEAD
       start_path: docs
+    - url: https://github.com/dev-centr/keyward.git
+      branches: HEAD
+      start_path: docs
     - url: .
       branches: HEAD
       start_path: tools-docs
