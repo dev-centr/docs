@@ -16,7 +16,7 @@ xref:general-knowledge::explanation/infrastructure/studio-mcp-install-strategies
 xref:general-knowledge::reference/ai-studio-tooling-catalog.adoc[AI studio tooling catalog]
 
 Related (own-your-inbox product)::
-xref:tools/agentic-email-integration.adoc[Agentic Email Integration]
+xref:tools:agentic-email-integration:index.adoc[Agentic Email Integration]
 
 == Highlights
 

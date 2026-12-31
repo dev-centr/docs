@@ -1,7 +1,0 @@
-= Easy Installer (renamed)
-:navtitle: Easy Installer
-:description: Redirect — Easy Installer was renamed to Ibex.
-
-**Easy Installer** was renamed to **Ibex** (*Install Builder EXtension*).
-
-See xref:tools/ibex.adoc[Ibex] and xref:tools:ibex:index.adoc[component docs].

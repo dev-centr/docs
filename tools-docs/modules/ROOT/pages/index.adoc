@@ -14,8 +14,8 @@ This component is the **Tools** documentation hub. Each product below is its own
 | xref:agent-rules:index.adoc[Agent Rules]
 | Forkable modular agent rules and skills for local AI coding assistants.
 
-| xref:rules-manager:index.adoc[Rules Manager]
-| Compose/watch daemon + tray for agent-rules.
+| xref:rules-manager:index.adoc[Agent Rules Manager]
+| Headless `agent-rules` engine, CLI, and Tauri v2 + SolidJS 2 desktop manager for layered agent rules, skills, and AgentWorkspace.
 
 | xref:rundock:index.adoc[Rundock]
 | A dock for developers to run, manage, and monitor local instances of software.
@@ -49,6 +49,9 @@ This component is the **Tools** documentation hub. Each product below is its own
 
 | xref:uniconfig:index.adoc[UniConfig]
 | Schema-driven desktop config panel.
+
+| xref:uniprovider:index.adoc[UniProvider]
+| Reference implementation of the Open Provider Registry (OPR) for online and offline model runners.
 
 | xref:toolchain-framework:index.adoc[Toolchain Framework]
 | Practice kit: schemas, adapters, validators.

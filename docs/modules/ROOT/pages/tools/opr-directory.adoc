@@ -8,5 +8,5 @@ Stack: SolidStart SSR, Netlify (default) or Vercel, JSON file or Turso remote.
 * Status: link:https://github.com/dev-centr/opr-directory/blob/main/STATUS.adoc[STATUS.adoc]
 * Repo: link:https://github.com/dev-centr/opr-directory[dev-centr/opr-directory]
 * Planned host: `providers.devcentr.org` (point DNS when the Netlify/Vercel site is live)
-* Local sibling: xref:tools/uniprovider.adoc[UniProvider]
+* Local sibling: xref:tools:uniprovider:index.adoc[UniProvider]
 * Catalog: link:https://devcentr.org/ideas/opr-directory[Apps / OPR Directory]
