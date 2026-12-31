@@ -187,22 +187,6 @@ html.dark-theme .doc .admonitionblock td.content code {
   line-height: 1.6;
 }
 
-/*
- * Theme toggle timing (until rolling valentus v2 / antora-dark-mode ships
- * html.valentus-theme-vt). Chromium uses View Transitions at 0.28s while Valentus
- * chrome keeps permanent --valentus-transition paint rules at 0.2s — those regions
- * finish early. Kill competing transitions for the VT duration only.
- */
-@media (prefers-reduced-motion: no-preference) {
-  html:active-view-transition,
-  html:active-view-transition *,
-  html:active-view-transition *::before,
-  html:active-view-transition *::after {
-    transition: none !important;
-  }
-}
-
-
 html.dark-theme .footer .footer-related-label { color: #a9afb8; }
 /* Metadata uses opaque ink, not alpha-dimmed labels on the light canvas. */
 html:not(.dark-theme) .page-context,
